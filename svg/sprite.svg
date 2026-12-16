@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+  <symbol id="floppy" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+    <path fill-rule="evenodd" d="M0 0H13V1H14V2H15V3H16V16H0Z M1 1H12V2H13V3H14V4H15V15H1Z" />
+    <path fill-rule="evenodd" d="M4 1H12V6H4Z M5 1H11V5H5Z" />
+    <path d="M9 2H11V4H9Z" />
+    <path fill-rule="evenodd" d="M3 9H13V15H3Z M4 10H12V15H4Z" />
+  </symbol>
+</svg>
