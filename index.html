@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,65 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <h1 class="header__logo">&lt;/HTML&gt;</h1>
+      <p class="header__title">Закрывающий тег</p>
+    </header>
+
+    <main class="main">
+      <ul class="cards content-width">
+        <li>
+          <article class="card">
+            <h2 class="card__title">Старт в нулевой спринт: Подготовка к работе</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image card__image--excitement" src="./images/van.svg" alt="Пиксельный фургон на закате" />
+              <p class="card__label">Предвкушение</p>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Это было самое начало пути. …</p>
+              <p class="card__text">Хотелось сразу всё попробовать …</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" viewBox="-2 -2 18 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+                    <g class="heart">
+                      <path class="main-body" fill="transparent" fill-rule="evenodd" d="M2 1H6V2H8V1H12V2H13V6H12V7H11V8H10V9H9V10H8V11H6V10H5V9H4V8H3V7H2V6H1V2H2Z M2 2H4V3H3V4H2Z" />
+                      <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M2 0H6V1H8V0H12V1H13V2H14V6H13V7H12V8H11V9H10V10H9V11H8V12H6V11H5V10H4V9H3V8H2V7H1V6H0V2H1V1H2Z M2 1H6V2H8V1H12V2H13V6H12V7H11V8H10V9H9V10H8V11H6V10H5V9H4V8H3V7H2V6H1V2H2Z" />
+                      <path class="core" fill="transparent" d="M6 4H8V5H9V7H8V8H6V7H5V5H6Z" />
+                    </g>
+                    <path class="sparks" fill="var(--animation-fill-color)" d="M-2 4h1v1h-1zM15 4h1v1h-1zM1 -2h1v1h-1zM7 -2h1v1h-1zM12 -1h1v1h-1zM0 10h1v1h-1zM13 10h1v1h-1zM7 13h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <!-- ещё 7 карточек: card__image--blank, --anxiety, --ideal, --lightness, --calm, --confusion, --acceptance -->
+      </ul>
+
+      <button class="button save-button" type="button">
+        <svg class="button__icon" aria-hidden="true" focusable="false">
+          <use href="./svg/sprite.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+
+    <dialog class="dialog" aria-labelledby="dialog-text">
+      <svg class="dialog__icon" aria-hidden="true" focusable="false">
+        <use href="./svg/sprite.svg#floppy"></use>
+      </svg>
+      <p class="dialog__text" id="dialog-text">Вставьте дискету, чтобы продолжить</p>
+      <form class="dialog__form" method="dialog">
+        <button class="button dialog__button">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
